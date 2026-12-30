@@ -69,6 +69,6 @@ The application launches the welcome screen, then the login screen. After succes
 
 ## Contact
 
-- **Name:** `[Your name or team]`
-- **Email:** `[your-email@example.com]`
-- **Project/site:** `[Project URL]`
+- **Name:** `Muhammad Haseeb`
+- **Email:** `haseebnew352@gmail.com`
+- 
